@@ -1,0 +1,6 @@
+data/
+*.jsonl
+*.zip
+.venv/
+__pycache__/
+.idea/
