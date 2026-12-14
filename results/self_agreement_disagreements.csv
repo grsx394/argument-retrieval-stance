@@ -1,0 +1,22 @@
+qid,doc_id,relevance_2,stance_2,reason_2,relevance_1,stance_1,reason_1
+q12,af032b19-2019-04-18T19:11:07Z-00007-000,1,con,"just stance stated, initial rules setting and introduction",0,none,"Debate setup, no actual argument"
+q05,8b68ae4-2019-04-17T11:47:47Z-00097-000,0,none,no stance stated,2,pro,Expert: emissions cuts require nuclear expansion
+q11,b186eedb-2019-04-18T13:33:13Z-00005-000,2,con,enogh evidence given for stance,1,con,Unsafe; fetuses feel pain
+q10,862bd0ff-2019-04-18T11:42:52Z-00002-000,2,pro,enough evidence given for stance,1,pro,"Addiction, self-centeredness harm teens"
+q03,8e56b01-2019-04-18T16:27:35Z-00007-000,1,pro,"just stance stated, initial rules setting and introduction",0,none,"Debate setup, no actual argument"
+q12,6b19ced-2019-04-18T16:55:34Z-00005-000,2,pro,enough evidence given for stance,1,pro,"Fewer guns, fewer murders, like Canada"
+q01,c132453f-2019-04-18T17:16:46Z-00003-000,2,con,enough evidence given for stance,1,con,School (any) builds adaptability and responsibility
+q02,8944c7f4-2019-04-18T12:00:04Z-00000-000,2,con,enough evidence given for stance,1,con,"Too costly, dropouts waste, quality drops"
+q11,7586b8bc-2019-04-18T16:04:45Z-00005-000,0,none,"mixed opinions given, no clear stance",2,pro,Protects women's health; fetus can't feel pain
+q12,220ad58c-2019-04-18T12:53:30Z-00003-000,1,con,"just stance stated, initial rules setting and introduction",0,none,"Opening statement, no actual argument"
+q07,452eaf9c-2019-04-18T19:48:30Z-00002-000,1,con,evidence given for stance but not strong enough,2,con,"Teens uninformed, parent-biased, immature"
+q10,25227bca-2019-04-18T15:55:17Z-00003-000,2,pro,enough evidence given for stance ,1,pro,Ban anonymity to curb cyberbullying
+q02,2ea519c-2019-04-18T15:42:30Z-00000-000,2,con,enough evidence given for stance ,1,con,"Free college bankrupts colleges, economy"
+q02,a96d2cbd-2019-04-18T13:46:35Z-00000-000,1,con,evidence given for stance but not strong enough,2,con,Costs outweigh benefits; degrees wasted
+q05,53b7edd-2019-04-18T15:25:15Z-00004-000,2,con,"gives alternative options, suggests cons regarding nuclear energy usage",1,con,Renewables safer; nuclear too dangerous
+q08,7430258b-2019-04-18T12:09:01Z-00002-000,0,none,"just talks about tech, not smartphone",1,con,Classroom technology aids learning
+q05,2af37da-2019-04-18T14:40:43Z-00003-000,2,pro,enough evidence given for stance,1,pro,Nuclear prevented gigatonnes of emissions
+q06,815a073a-2019-04-18T17:21:14Z-00003-000,2,con,enough evidence given for stance ,1,con,"Addictive, health costs, child access"
+q02,95a3f9c1-2019-04-18T13:57:26Z-00001-000,2,con,enough evidence given for stance ,2,pro,States could fund free public college
+q12,9d41bfd8-2019-04-18T15:29:31Z-00002-000,1,con,"mixed opinions given through rebuttals, but have made a stance",1,pro,Texas needs stricter background checks
+q12,8c4d2ba1-2019-04-18T18:15:06Z-00000-000,2,pro,enough evidence given for stance,1,pro,"Stricter laws, background checks protect society"
