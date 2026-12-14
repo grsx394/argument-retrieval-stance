@@ -17,6 +17,7 @@ KEYS = ["qid", "doc_id"]
 
 ap = argparse.ArgumentParser()
 ap.add_argument("--exclude", default="", help="comma-separated qids to leave out")
+ap.add_argument("--batch", default="all", choices=["all", "batch1", "batch2"])
 args = ap.parse_args()
 exclude = [q for q in args.exclude.split(",") if q]
 
@@ -46,6 +47,8 @@ df = pd.concat(frames, ignore_index=True)
 nli = pd.concat([pd.read_csv(f) for f in glob.glob("results/nli_scores*.csv")])
 nli = nli[KEYS + ["nli_stance"]].drop_duplicates(KEYS)
 df = df.merge(nli, on=KEYS, how="left")
+if args.batch != "all":
+    df = df[df.batch == args.batch]
 assert df.relevance.notna().all(), "unlabeled pooled results"
 assert df.nli_stance.notna().all(), "missing NLI scores (batch 2 needs its own scoring run)"
 if exclude:
