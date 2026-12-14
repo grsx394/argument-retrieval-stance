@@ -1,0 +1,7 @@
+{
+  "min_words": 15,
+  "total": 382545,
+  "removed_short": 65815,
+  "removed_duplicate": 2279,
+  "kept": 314451
+}
