@@ -1,0 +1,21 @@
+qid,me pro/con/none in top10,NLI pro/con/none in top10,swapped IN,swapped OUT
+q01,5/4/1,4/3/3,-,-
+q02,2/7/1,4/5/1,-,-
+q03,1/2/7,6/4/0,-,-
+q04,4/6/0,5/5/0,-,-
+q05,2/7/1,1/5/4,-,-
+q06,5/2/3,8/2/0,r11 rel1 me:con NLI:con,r10 rel1 me:pro NLI:pro
+q07,6/3/1,6/3/1,r13 rel2 me:con NLI:con,r10 rel1 me:con NLI:none
+q08,2/1/7,0/6/4,-,-
+q09,4/6/0,3/7/0,-,-
+q10,7/2/1,2/1/7,r18 rel1 me:con NLI:con,r10 rel0 me:none NLI:none
+q11,5/2/3,9/0/1,r12 rel1 me:con NLI:con,r10 rel1 me:pro NLI:pro
+q12,3/5/2,3/4/3,r11 rel2 me:pro NLI:pro,r10 rel2 me:con NLI:none
+q13,5/5/0,6/4/0,r11 rel1 me:con NLI:con,r9 rel2 me:pro NLI:pro
+q14,8/2/0,8/1/1,-,-
+q15,7/2/1,8/0/2,-,-
+q16,3/7/0,1/7/2,r14 rel2 me:pro NLI:pro; r15 rel1 me:pro NLI:pro,r9 rel2 me:con NLI:con; r10 rel2 me:pro NLI:con
+q17,5/3/2,6/4/0,r15 rel2 me:pro NLI:con,r10 rel2 me:pro NLI:pro
+q18,4/5/1,6/4/0,r11 rel2 me:con NLI:con,r7 rel2 me:pro NLI:pro
+q19,1/6/3,3/4/3,-,-
+q20,6/4/0,8/1/1,-,-
